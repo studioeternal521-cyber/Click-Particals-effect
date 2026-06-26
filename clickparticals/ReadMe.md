@@ -15,4 +15,4 @@ A simple interactive particle explosion effect built using vanilla JavaScript, H
 - JavaScript (Vanilla)
 
 ## Preview
-(Add a screenshot or GIF here)
+![Particle Click Explosion](./screenshots/demo1.png)
